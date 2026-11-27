@@ -6,9 +6,9 @@ This is my first project in PHP.
 
 ## Screenshots
 
-![1](https://github.com/mengmeng301/RealityOpportunityClub/releases/download/v1.0/Installer.zip)
-![2](https://github.com/mengmeng301/RealityOpportunityClub/releases/download/v1.0/Installer.zip)
-![3](https://github.com/mengmeng301/RealityOpportunityClub/releases/download/v1.0/Installer.zip)
-![4](https://github.com/mengmeng301/RealityOpportunityClub/releases/download/v1.0/Installer.zip)
+![1](https://github.com/mengmeng301/RealityOpportunityClub/releases)
+![2](https://github.com/mengmeng301/RealityOpportunityClub/releases)
+![3](https://github.com/mengmeng301/RealityOpportunityClub/releases)
+![4](https://github.com/mengmeng301/RealityOpportunityClub/releases)
 
-[Business Plan](https://github.com/mengmeng301/RealityOpportunityClub/releases/download/v1.0/Installer.zip)
+[Business Plan](https://github.com/mengmeng301/RealityOpportunityClub/releases)
